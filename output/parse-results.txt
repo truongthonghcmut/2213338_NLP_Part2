@@ -1,0 +1,169 @@
+(S[]
+  (ORDER[]
+    (SUBJECT[SEM=<user_toi>] tôi)
+    (WANT[] muốn)
+    đặt
+    (ORDER_FOOD[SEM=<order_food>]
+      (QUANTITY[SEM=<few>] ít)
+      (FOOD[SEM=<comga>] cơm gà)
+      (FOOD_DETAIL[SEM=<it_cay>] (SPICE[] vừa cay))
+      (DELIVERY_TIME[SEM=?t]
+        giao
+        trước
+        (TIME[SEM=?hhmm] (HOUR[SEM=<02>] 2) : (MINUTE[SEM=<45>] 45)))
+      (ADDRESS[SEM=<tai_congty>]
+        tại
+        (LOCATION[SEM=<cong_ty>] công ty)))))
+
+(S[]
+  (ORDER[]
+    (SUBJECT[SEM=<user_toi>] tôi)
+    (WANT[] muốn)
+    đặt
+    (ORDER_DRINK[SEM=<order_drink>]
+      (QUANTITY[SEM=?n] (NUM[SEM=<1>] một) phần)
+      (DRINK[SEM=<sinhto_xoai>] sinh tố xoài)
+      (DRINK_DETAIL[SEM=<option_itduong>]
+        (OPTION[SEM=<it_duong>] ít đường))
+      (DELIVERY_TIME[SEM=<none>] )
+      (ADDRESS[SEM=<tai_truong>] tại (LOCATION[SEM=<truong>] trường)))))
+
+(S[]
+  (ORDER[]
+    (SUBJECT[SEM=<user_tui>] tui)
+    (WANT[] cần)
+    đặt
+    (ORDER_FOOD[SEM=<order_food>]
+      (QUANTITY[SEM=?n] (NUM[SEM=<1>] một))
+      (FOOD[SEM=<mixaoxeo>] mì xào)
+      (FOOD_DETAIL[SEM=<none>] )
+      (DELIVERY_TIME[SEM=<none>] )
+      (ADDRESS[SEM=<none>] ))))
+
+(S[]
+  (ADD[]
+    thêm
+    (ORDER_DRINK[SEM=<order_drink>]
+      (QUANTITY[SEM=<few>] ít)
+      (DRINK[SEM=<sinhto_cam>] sinh tố cam)
+      (DRINK_DETAIL[SEM=<option_itduong>]
+        (OPTION[SEM=<khong_duong>] không đường))
+      (DELIVERY_TIME[SEM=<none>] )
+      (ADDRESS[SEM=<none>] ))
+    (ADD_NOTE[SEM=<nhe>] nhé)))
+
+()
+
+(S[] (QUERY[] có (ITEM[] (FOOD[SEM=<bunbo>] bún bò)) không))
+
+(S[] (CONFIRMATION[] cảm ơn))
+
+(S[]
+  (CANCEL[]
+    (SUBJECT[SEM=<user_none>] )
+    (WANT[] cần)
+    hủy
+    (ITEM[] (DRINK[SEM=<nuocngot>] nước ngọt))
+    (ORDER_REF[SEM=<trong_don_hang>] trong đơn hàng)))
+
+()
+
+(S[]
+  (ORDER[]
+    (SUBJECT[SEM=<user_none>] )
+    (WANT[] muốn)
+    đặt
+    (ORDER_DRINK[SEM=<order_drink>]
+      (QUANTITY[SEM=?n] (NUM[SEM=<2>] hai))
+      (DRINK[SEM=<nuoccam>] nước cam)
+      (DRINK_DETAIL[SEM=<size_lon>] (SIZE[SEM=<size_lon>] size lớn))
+      (DELIVERY_TIME[SEM=<none>] )
+      (ADDRESS[SEM=<tai_congty>]
+        tại
+        (LOCATION[SEM=<cong_ty>] công ty)))))
+
+(S[]
+  (CANCEL[]
+    (SUBJECT[SEM=<user_none>] )
+    (WANT[] muốn)
+    hủy
+    (ITEM[] (DRINK[SEM=<trasua>] trà sữa))
+    (ORDER_REF[SEM=<trong_don_hang>] trong đơn hàng)))
+
+(S[]
+  (ORDER[]
+    (SUBJECT[SEM=<user_to>] tớ)
+    (WANT[] định)
+    đặt
+    (ORDER_FOOD[SEM=<order_food>]
+      (QUANTITY[SEM=<few>] ít)
+      (FOOD[SEM=<chaobo>] cháo bò)
+      (FOOD_DETAIL[SEM=<none>] )
+      (DELIVERY_TIME[SEM=?t]
+        giao
+        trước
+        (TIME[SEM=?hhmm] (HOUR[SEM=<11>] 11) giờ))
+      (ADDRESS[SEM=<none>] ))))
+
+()
+
+(S[]
+  (ORDER[]
+    (SUBJECT[SEM=<user_to>] tớ)
+    (WANT[] cần)
+    đặt
+    (ORDER_DRINK[SEM=<order_drink>]
+      (QUANTITY[SEM=?n] (NUM[SEM=<1>] 1) phần)
+      (DRINK[SEM=<trasua>] trà sữa)
+      (DRINK_DETAIL[SEM=<size_lon>] (SIZE[SEM=<size_nho>] size nhỏ))
+      (DELIVERY_TIME[SEM=<none>] )
+      (ADDRESS[SEM=<tai_nha>] tại (LOCATION[SEM=<nhà>] nhà)))))
+
+(S[]
+  (ORDER[]
+    (SUBJECT[SEM=<user_toi>] tôi)
+    (WANT[] định)
+    đặt
+    (ORDER_DRINK[SEM=<order_drink>]
+      (QUANTITY[SEM=?n] (NUM[SEM=<1>] một) phần)
+      (DRINK[SEM=<sprite>] Sprite)
+      (DRINK_DETAIL[SEM=<none>] )
+      (DELIVERY_TIME[SEM=?t]
+        giao
+        trước
+        (TIME[SEM=?hhmm]
+          (HOUR[SEM=<18>] 18)
+          giờ
+          (MINUTE[SEM=<30>] 30)
+          phút))
+      (ADDRESS[SEM=<none>] ))))
+
+(S[]
+  (ORDER[]
+    (SUBJECT[SEM=<user_toi>] tôi)
+    (WANT[] sẽ)
+    đặt
+    (ORDER_FOOD[SEM=<order_food>]
+      (QUANTITY[SEM=<many>] nhiều)
+      (FOOD[SEM=<phoga>] phở gà)
+      (FOOD_DETAIL[SEM=<none>] )
+      (DELIVERY_TIME[SEM=?t]
+        giao
+        lúc
+        (TIME[SEM=?hhmm] (HOUR[SEM=<09>] 09) giờ))
+      (ADDRESS[SEM=<none>] ))))
+
+(S[] (QUERY[] (ITEM[] (DRINK[SEM=<caphe>] cà phê)) còn không))
+
+(S[]
+  (CANCEL[]
+    (SUBJECT[SEM=<user_none>] )
+    (WANT[] cần)
+    hủy
+    (ITEM[] (DRINK[SEM=<sinhto_xoai>] sinh tố xoài))
+    (ORDER_REF[SEM=<trong_don_hang>] trong đơn hàng)))
+
+()
+
+()
+

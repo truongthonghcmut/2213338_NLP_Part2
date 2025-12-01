@@ -1,0 +1,93 @@
+{
+  "menu": [
+    {
+      "name": "phở bò",
+      "price": 45000,
+      "options": [
+        "ít cay",
+        "vừa cay"
+      ]
+    },
+    {
+      "name": "phở gà",
+      "price": 40000,
+      "options": [
+        "ít cay"
+      ]
+    },
+    {
+      "name": "cơm gà",
+      "price": 35000,
+      "options": [
+        "ít cay",
+        "vừa cay"
+      ]
+    },
+    {
+      "name": "gà rán",
+      "price": 30000,
+      "options": [
+        "giòn",
+        "không cay"
+      ]
+    },
+    {
+      "name": "trà sữa",
+      "price": 25000,
+      "options": [
+        "ít đường",
+        "nhiều đá",
+        "không đường"
+      ]
+    },
+    {
+      "name": "sinh tố xoài",
+      "price": 20000,
+      "options": [
+        "ít đường",
+        "không đường"
+      ]
+    },
+    {
+      "name": "nước cam",
+      "price": 27000,
+      "options": [
+        "ít đường",
+        "nhiều đá",
+        "không đường"
+      ]
+    },
+    {
+      "name": "bún bò",
+      "price": 30000,
+      "options": [
+        "ít cay"
+      ]
+    },
+    {
+      "name": "cà phê",
+      "price": 18000,
+      "options": [
+        "ít đường",
+        "không đường"
+      ]
+    },
+    {
+      "name": "sinh tố dâu",
+      "price": 25000,
+      "options": [
+        "ít đường",
+        "không đường"
+      ]
+    },
+    {
+      "name": "sinh tố cam",
+      "price": 25000,
+      "options": [
+        "ít đường",
+        "không đường"
+      ]
+    }
+  ],
+  "orders": []
+}

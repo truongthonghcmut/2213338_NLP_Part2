@@ -1,0 +1,32 @@
+=== Query: tôi muốn đặt hai nước cam size lớn giao lúc 7 giờ 30 tại công ty
+Grammatical relations - database:
+  action: ASK_DELIVERY_TIME
+  quantity: hai
+  db_item: drink(name='nước cam')
+  detail: size lớn
+  delivery_time: giao lúc 7 giờ 30
+  address: tại công ty
+
+=== Query: mình muốn hủy trà sữa trong đơn hàng
+Grammatical relations - database:
+  action: DELETE_ORDER
+  db_item: drink(name='trà sữa')
+  order_ref: trong đơn
+
+=== Query: cà phê còn không
+Grammatical relations - database:
+  action: CHECK_AVAILABLE
+  db_item: drink(name='cà phê')
+
+=== Query: cần hủy sinh tố xoài trong đơn hàng
+Grammatical relations - database:
+  action: DELETE_ORDER
+  db_item: unknown_item
+  order_ref: trong đơn
+
+=== Query: muốn hủy phở bò trong đơn hàng
+Grammatical relations - database:
+  action: DELETE_ORDER
+  db_item: food(name='phở', meat='bò')
+  order_ref: trong đơn
+

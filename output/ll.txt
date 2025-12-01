@@ -1,0 +1,84 @@
+=== Query: tôi muốn đặt hai nước cam size lớn giao lúc 7 giờ 30 tại công ty
+Semantic relations:
+  intent: order
+  subject: tôi
+  want: muốn
+  quantity: 2
+  item: nước cam
+  detail: size lớn
+  time: 07:30
+  address: tại công ty
+  order_ref: None
+  add_note: None
+Logical form:
+  order(item='nước cam', qty=2, detail='size lớn', time='07:30', address='tại công ty')
+Procedural semantics:
+  PROC: CREATE_ORDER(user, item='nước cam', qty=2, detail='size lớn', time='07:30', address='tại công ty')
+
+=== Query: mình muốn hủy trà sữa trong đơn hàng
+Semantic relations:
+  intent: cancel
+  subject: mình
+  want: muốn
+  quantity: None
+  item: trà sữa
+  detail: None
+  time: None
+  address: None
+  order_ref: trong đơn hàng
+  add_note: None
+Logical form:
+  cancel(item='trà sữa', ref='trong đơn hàng')
+Procedural semantics:
+  PROC: REMOVE_FROM_ORDER(user, item='trà sữa', ref='trong đơn hàng')
+
+=== Query: cà phê còn không
+Semantic relations:
+  intent: availability_query
+  subject: None
+  want: None
+  quantity: None
+  item: cà phê
+  detail: None
+  time: None
+  address: None
+  order_ref: None
+  add_note: None
+Logical form:
+  exists('cà phê')
+Procedural semantics:
+  PROC: CHECK_EXISTENCE(item='cà phê')
+
+=== Query: cần hủy sinh tố xoài trong đơn hàng
+Semantic relations:
+  intent: cancel
+  subject: None
+  want: cần
+  quantity: None
+  item: sinh tố xoài
+  detail: None
+  time: None
+  address: None
+  order_ref: trong đơn hàng
+  add_note: None
+Logical form:
+  cancel(item='sinh tố xoài', ref='trong đơn hàng')
+Procedural semantics:
+  PROC: REMOVE_FROM_ORDER(user, item='sinh tố xoài', ref='trong đơn hàng')
+
+=== Query: muốn hủy phở bò trong đơn hàng
+Semantic relations:
+  intent: cancel
+  subject: None
+  want: muốn
+  quantity: None
+  item: phở bò
+  detail: None
+  time: None
+  address: None
+  order_ref: trong đơn hàng
+  add_note: None
+Logical form:
+  cancel(item='phở bò', ref='trong đơn hàng')
+Procedural semantics:
+  PROC: REMOVE_FROM_ORDER(user, item='phở bò', ref='trong đơn hàng')

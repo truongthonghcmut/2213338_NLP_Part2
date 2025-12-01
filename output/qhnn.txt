@@ -1,0 +1,116 @@
+=== Query: tôi muốn đặt hai nước cam size lớn giao lúc 7 giờ 30 tại công ty
+Parse tree:
+(S[]
+  (ORDER[]
+    (SUBJECT[SEM=<user_toi>] tôi)
+    (WANT[] muốn)
+    đặt
+    (ORDER_DRINK[SEM=<order_drink>]
+      (QUANTITY[SEM=?n] (NUM[SEM=<2>] hai))
+      (DRINK[SEM=<nuoccam>] nước cam)
+      (DRINK_DETAIL[SEM=<size_lon>] (SIZE[SEM=<size_lon>] size lớn))
+      (DELIVERY_TIME[SEM=?t]
+        giao
+        lúc
+        (TIME[SEM=?hhmm]
+          (HOUR[SEM=<07>] 7)
+          giờ
+          (MINUTE[SEM=<30>] 30)))
+      (ADDRESS[SEM=<tai_congty>]
+        tại
+        (LOCATION[SEM=<cong_ty>] công ty)))))
+
+Semantic relations:
+  intent = delivery_time_query
+  subject = tôi
+  want = muốn
+  quantity = hai
+  item = nước cam
+  detail = size lớn
+  delivery_time = giao lúc 7 giờ 30
+  address = tại công ty
+  order_ref = None
+  add_note = None
+
+=== Query: mình muốn hủy trà sữa trong đơn hàng
+Parse tree:
+(S[]
+  (CANCEL[]
+    (SUBJECT[SEM=<user_minh>] mình)
+    (WANT[] muốn)
+    hủy
+    (ITEM[] (DRINK[SEM=<trasua>] trà sữa))
+    (ORDER_REF[SEM=<trong_don_hang>] trong đơn hàng)))
+
+Semantic relations:
+  intent = cancel
+  subject = mình
+  want = muốn
+  quantity = None
+  item = trà sữa
+  detail = None
+  delivery_time = None
+  address = None
+  order_ref = trong đơn
+  add_note = None
+
+=== Query: cà phê còn không
+Parse tree:
+(S[] (QUERY[] (ITEM[] (DRINK[SEM=<caphe>] cà phê)) còn không))
+
+Semantic relations:
+  intent = availability_query
+  subject = None
+  want = None
+  quantity = None
+  item = cà phê
+  detail = None
+  delivery_time = None
+  address = None
+  order_ref = None
+  add_note = None
+
+=== Query: cần hủy sinh tố xoài trong đơn hàng
+Parse tree:
+(S[]
+  (CANCEL[]
+    (SUBJECT[SEM=<user_none>] )
+    (WANT[] cần)
+    hủy
+    (ITEM[] (DRINK[SEM=<sinhto_xoai>] sinh tố xoài))
+    (ORDER_REF[SEM=<trong_don_hang>] trong đơn hàng)))
+
+Semantic relations:
+  intent = cancel
+  subject = None
+  want = cần
+  quantity = None
+  item = sinh tố
+  detail = None
+  delivery_time = None
+  address = None
+  order_ref = trong đơn
+  add_note = None
+
+=== Query: muốn hủy phở bò trong đơn hàng
+Parse tree:
+(S[]
+  (CANCEL[]
+    (SUBJECT[SEM=<user_none>] )
+    (WANT[] muốn)
+    hủy
+    (ITEM[] (FOOD[SEM=<phobo>] phở bò))
+    (ORDER_REF[SEM=<trong_don_hang>] trong đơn hàng)))
+
+Semantic relations:
+  intent = cancel
+  subject = None
+  want = muốn
+  quantity = None
+  item = phở bò
+  detail = None
+  delivery_time = None
+  address = None
+  order_ref = trong đơn
+  add_note = None
+

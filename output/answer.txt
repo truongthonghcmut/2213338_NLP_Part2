@@ -1,0 +1,34 @@
+Q: có những món nào trong menu?
+A: Menu hiện có: phở bò, phở gà, cơm gà, gà rán, trà sữa, sinh tố xoài, nước cam, bún bò, cà phê, sinh tố dâu, sinh tố cam
+
+Q: có trà sữa không?
+A: Có, món trà sữa có trong menu.
+
+Q: trà sữa giá bao nhiêu?
+A: Giá của trà sữa là 25000 VND.
+
+Q: tôi đã đặt những món gì?
+A: Bạn chưa đặt món nào.
+
+Q: thêm 1 ly trà sữa vào đơn.
+A: Đã thêm 1 x trà sữa vào đơn.
+
+Q: tôi đã đặt những món gì?
+A: Bạn đã đặt:
+- 1 x trà sữa
+
+Q: thêm 1 ly trà sữa vào đơn.
+A: Đã thêm 1 x trà sữa vào đơn.
+
+Q: tôi đã đặt những món gì?
+A: Bạn đã đặt:
+- 2 x trà sữa
+
+Q: muốn hủy trà sữa trong đơn hàng
+A: Đã huỷ toàn bộ trà sữa khỏi đơn.
+
+Q: muốn hủy trà sữa trong đơn hàng
+A: Bạn không có trà sữa trong đơn.
+
+Q: hello world
+A: Tôi chưa hiểu yêu cầu này.

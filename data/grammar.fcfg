@@ -1,0 +1,210 @@
+% start S
+
+S -> ORDER
+S -> QUERY
+S -> ADD
+S -> CANCEL
+S -> INFO_REQUEST
+S -> CONFIRMATION
+
+ORDER -> SUBJECT WANT "đặt" ORDER_FOOD
+ORDER -> SUBJECT WANT "đặt" ORDER_DRINK
+
+ADD -> "thêm" ORDER_FOOD ADD_NOTE
+ADD -> "thêm" ORDER_DRINK ADD_NOTE
+
+CANCEL -> SUBJECT WANT "hủy" ITEM ORDER_REF
+
+ORDER_FOOD[SEM=<order_food>] -> QUANTITY FOOD[SEM=?f] FOOD_DETAIL[SEM=?d] DELIVERY_TIME[SEM=?t] ADDRESS[SEM=?a]
+ORDER_DRINK[SEM=<order_drink>] -> QUANTITY DRINK[SEM=?f] DRINK_DETAIL[SEM=?d] DELIVERY_TIME[SEM=?t] ADDRESS[SEM=?a]
+
+QUERY -> "có" ITEM "không"
+QUERY -> "phải" "có" ITEM "không"
+QUERY -> ITEM "còn" "không"
+
+INFO_REQUEST -> "bao" "giờ" "giao"
+INFO_REQUEST -> "khi" "nào" "giao"
+INFO_REQUEST -> "giá" "bao" "nhiêu"
+INFO_REQUEST -> "tổng" "tiền" "là" "bao" "nhiêu"
+
+CONFIRMATION -> "vâng" | "ok" | "được" "rồi" | "cảm" "ơn"
+
+SUBJECT[SEM=<user_toi>] -> "tôi"
+SUBJECT[SEM=<user_minh>] -> "mình"
+SUBJECT[SEM=<user_to>] -> "tớ"
+SUBJECT[SEM=<user_tui>] -> "tui"
+SUBJECT[SEM=<user_none>] -> 
+
+WANT -> "muốn" | "sẽ" | "định" | "cần"
+
+QUANTITY[SEM=?n] -> NUM "phần"
+QUANTITY[SEM=?n] -> NUM
+QUANTITY[SEM=<one>] -> "một"
+QUANTITY[SEM=<one_part>] -> "một" "phần"
+QUANTITY[SEM=<many>] -> "nhiều"
+QUANTITY[SEM=<few>] -> "ít"
+
+NUM[SEM=<1>] -> "1" | "một"
+NUM[SEM=<2>] -> "2" | "hai"
+NUM[SEM=<3>] -> "3" | "ba"
+NUM[SEM=<4>] -> "4" | "bốn"
+NUM[SEM=<5>] -> "5" | "năm"
+NUM[SEM=<6>] -> "6" | "sáu"
+NUM[SEM=<7>] -> "7" | "bảy"
+NUM[SEM=<8>] -> "8" | "tám"
+NUM[SEM=<9>] -> "9" | "chín"
+NUM[SEM=<10>] -> "10" | "mười"
+
+ITEM -> FOOD | DRINK
+
+FOOD[SEM=<phobo>] -> "phở" "bò"
+FOOD[SEM=<phoga>] -> "phở" "gà"
+FOOD[SEM=<bunbo>] -> "bún" "bò"
+FOOD[SEM=<bunga>] -> "bún" "gà"
+FOOD[SEM=<comga>] -> "cơm" "gà"
+FOOD[SEM=<combo>] -> "cơm" "bò"
+FOOD[SEM=<mixaoxeo>] -> "mì" "xào"
+FOOD[SEM=<chaoga>] -> "cháo" "gà"
+FOOD[SEM=<chaobo>] -> "cháo" "bò"
+
+DRINK[SEM=<trasua>] -> "trà" "sữa"
+DRINK[SEM=<caphe>] -> "cà" "phê"
+DRINK[SEM=<nuoccam>] -> "nước" "cam"
+DRINK[SEM=<sinhto_xoai>] -> "sinh" "tố" "xoài"
+DRINK[SEM=<sinhto_cam>] -> "sinh" "tố" "cam"
+DRINK[SEM=<sinhto_dau>] -> "sinh" "tố" "dâu"
+DRINK[SEM=<nuocngot>] -> "nước" "ngọt"
+DRINK[SEM=<pepsi>] -> "Pepsi"
+DRINK[SEM=<sprite>] -> "Sprite"
+
+
+FOOD_DETAIL[SEM=<none>] -> 
+FOOD_DETAIL[SEM=<it_cay>] -> SPICE
+DRINK_DETAIL[SEM=<none>] -> 
+DRINK_DETAIL[SEM=<size_lon>] -> SIZE
+DRINK_DETAIL[SEM=<option_itduong>] -> OPTION
+
+SPICE -> "ít" "cay" | "vừa" "cay" | "rất" "cay"
+
+SIZE[SEM=<size_lon>] -> "size" "lớn"
+SIZE[SEM=<size_nho>] -> "size" "nhỏ"
+SIZE[SEM=<ly_to>] -> "ly" "to"
+SIZE[SEM=<ly_vua>] -> "ly" "vừa"
+
+OPTION[SEM=<it_duong>] -> "ít" "đường"
+OPTION[SEM=<nhieu_da>] -> "nhiều" "đá"
+OPTION[SEM=<it_da>] -> "ít" "đá"
+OPTION[SEM=<khong_duong>] -> "không" "đường"
+
+DELIVERY_TIME[SEM=<none>] -> 
+DELIVERY_TIME[SEM=?t] -> "giao" "lúc" TIME[SEM=?t]
+DELIVERY_TIME[SEM=?t] -> "giao" "trước" TIME[SEM=?t]
+
+TIME[SEM=?hhmm] -> HOUR ":" MINUTE
+TIME[SEM=?hhmm] -> HOUR "giờ" MINUTE
+TIME[SEM=?hhmm] -> HOUR "giờ"
+TIME[SEM=?hhmm] -> HOUR "giờ" MINUTE "phút"
+
+HOUR[SEM=<00>] -> "00" | "0"
+HOUR[SEM=<01>] -> "01" | "1"
+HOUR[SEM=<02>] -> "02" | "2"
+HOUR[SEM=<03>] -> "03" | "3"
+HOUR[SEM=<04>] -> "04" | "4"
+HOUR[SEM=<05>] -> "05" | "5"
+HOUR[SEM=<06>] -> "06" | "6"
+HOUR[SEM=<07>] -> "07" | "7"
+HOUR[SEM=<08>] -> "08" | "8"
+HOUR[SEM=<09>] -> "09" | "9"
+HOUR[SEM=<10>] -> "10"
+HOUR[SEM=<11>] -> "11"
+HOUR[SEM=<12>] -> "12"
+HOUR[SEM=<13>] -> "13"
+HOUR[SEM=<14>] -> "14"
+HOUR[SEM=<15>] -> "15"
+HOUR[SEM=<16>] -> "16"
+HOUR[SEM=<17>] -> "17"
+HOUR[SEM=<18>] -> "18"
+HOUR[SEM=<19>] -> "19"
+HOUR[SEM=<20>] -> "20"
+HOUR[SEM=<21>] -> "21"
+HOUR[SEM=<22>] -> "22"
+HOUR[SEM=<23>] -> "23"
+
+MINUTE[SEM=<00>] -> "00" | "0"
+MINUTE[SEM=<01>] -> "01" | "1"
+MINUTE[SEM=<02>] -> "02" | "2"
+MINUTE[SEM=<03>] -> "03" | "3"
+MINUTE[SEM=<04>] -> "04" | "4"
+MINUTE[SEM=<05>] -> "05" | "5"
+MINUTE[SEM=<06>] -> "06" | "6"
+MINUTE[SEM=<07>] -> "07" | "7"
+MINUTE[SEM=<08>] -> "08" | "8"
+MINUTE[SEM=<09>] -> "09" | "9"
+MINUTE[SEM=<10>] -> "10"
+MINUTE[SEM=<11>] -> "11"
+MINUTE[SEM=<12>] -> "12"
+MINUTE[SEM=<13>] -> "13"
+MINUTE[SEM=<14>] -> "14"
+MINUTE[SEM=<15>] -> "15"
+MINUTE[SEM=<16>] -> "16"
+MINUTE[SEM=<17>] -> "17"
+MINUTE[SEM=<18>] -> "18"
+MINUTE[SEM=<19>] -> "19"
+MINUTE[SEM=<20>] -> "20"
+MINUTE[SEM=<21>] -> "21"
+MINUTE[SEM=<22>] -> "22"
+MINUTE[SEM=<23>] -> "23"
+MINUTE[SEM=<24>] -> "24"
+MINUTE[SEM=<25>] -> "25"
+MINUTE[SEM=<26>] -> "26"
+MINUTE[SEM=<27>] -> "27"
+MINUTE[SEM=<28>] -> "28"
+MINUTE[SEM=<29>] -> "29"
+MINUTE[SEM=<30>] -> "30"
+MINUTE[SEM=<31>] -> "31"
+MINUTE[SEM=<32>] -> "32"
+MINUTE[SEM=<33>] -> "33"
+MINUTE[SEM=<34>] -> "34"
+MINUTE[SEM=<35>] -> "35"
+MINUTE[SEM=<36>] -> "36"
+MINUTE[SEM=<37>] -> "37"
+MINUTE[SEM=<38>] -> "38"
+MINUTE[SEM=<39>] -> "39"
+MINUTE[SEM=<40>] -> "40"
+MINUTE[SEM=<41>] -> "41"
+MINUTE[SEM=<42>] -> "42"
+MINUTE[SEM=<43>] -> "43"
+MINUTE[SEM=<44>] -> "44"
+MINUTE[SEM=<45>] -> "45"
+MINUTE[SEM=<46>] -> "46"
+MINUTE[SEM=<47>] -> "47"
+MINUTE[SEM=<48>] -> "48"
+MINUTE[SEM=<49>] -> "49"
+MINUTE[SEM=<50>] -> "50"
+MINUTE[SEM=<51>] -> "51"
+MINUTE[SEM=<52>] -> "52"
+MINUTE[SEM=<53>] -> "53"
+MINUTE[SEM=<54>] -> "54"
+MINUTE[SEM=<55>] -> "55"
+MINUTE[SEM=<56>] -> "56"
+MINUTE[SEM=<57>] -> "57"
+MINUTE[SEM=<58>] -> "58"
+MINUTE[SEM=<59>] -> "59"
+
+ADDRESS[SEM=<none>] -> 
+ADDRESS[SEM=<tai_nha>] -> "tại" LOCATION[SEM=<nhà>]
+ADDRESS[SEM=<tai_congty>] -> "tại" LOCATION[SEM=<cong_ty>]
+ADDRESS[SEM=<tai_truong>] -> "tại" LOCATION[SEM=<truong>]
+ADDRESS[SEM=<tai_van_phong>] -> "tại" LOCATION[SEM=<van_phong>]
+
+LOCATION[SEM=<nhà>] -> "nhà"
+LOCATION[SEM=<cong_ty>] -> "công" "ty"
+LOCATION[SEM=<truong>] -> "trường"
+LOCATION[SEM=<van_phong>] -> "văn" "phòng"
+
+ORDER_REF[SEM=<trong_don_hang>] -> "trong" "đơn" "hàng"
+ORDER_REF[SEM=<trong_don>] -> "trong" "đơn"
+
+ADD_NOTE[SEM=<vao_don_nhe>] -> "vào" "đơn" "nhé"
+ADD_NOTE[SEM=<nhe>] -> "nhé"
+ADD_NOTE[SEM=<luon>] -> "luôn"
